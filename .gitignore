@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Cascade files
+cascades/
+
+# Data files
+data/
+
+# Ignore specific files
+README.md
+uv.lock
+pyproject.toml
